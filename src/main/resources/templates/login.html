@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{base::layout(~{::section})}">
+
+<head>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+<section>
+<!-- Start Login Form -->
+<div class="container mt-5">
+    
+    <div class="row align-items-center">
+
+        <!-- Left Image -->
+        <div class="col-md-6 p-4">
+            <img src="img/category_img/ecom.png"
+                 class="img-fluid"
+                 alt="">
+        </div>
+
+        <!-- Right Form -->
+        <div class="col-md-6 p-4">
+            <div class="card shadow p-3 mb-5 bg-white rounded">
+
+                <div class="card-header text-center ">
+                    <p class="fs-3 mb-0 ">Login</p>
+                </div>
+
+                <div class="card-body">
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input class="form-control" name="email" type="email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input class="form-control" name="password" type="password" required>
+                        </div>
+
+                        <div class="d-grid">
+                           <div class="continer text-center">  <button class="btn btn-primary btn-lg" >Login</button></div>
+                        </div>
+
+                    </form>
+                </div>
+                <div class="card-footer text-center">
+                <a href=" #">Forgot Password</a><br />Don't have account
+                 <a href=" #">Create New</a><br />
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<!-- End Login Form -->
+</section>
+
+</body>
+</html>
